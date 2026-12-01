@@ -1,0 +1,6 @@
+llm:
+  provider: openai
+  enabled: true
+  base_url: https://api.example.com/v1
+  model: YOUR_MODEL_NAME
+  api_key_env: DRC_LLM_API_KEY

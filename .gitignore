@@ -1,0 +1,11 @@
+/runs/
+/results/
+/tmp/
+/benchmarks/EvoDRC/
+/.venv/
+/venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*

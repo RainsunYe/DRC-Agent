@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+RELEASE_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$RELEASE_ROOT"
+export PYTHONPATH="$RELEASE_ROOT/lib${PYTHONPATH:+:$PYTHONPATH}"
+exec python3.12 -c 'from drc_agent.cli import main; raise SystemExit(main())' "$@"
