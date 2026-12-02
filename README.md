@@ -169,3 +169,18 @@ DRC-Agent/
 ├── requirements-tested.txt       # Pinned dependency versions
 └── runs/                         # Created when experiments run
 ```
+
+## Citation
+
+If you use DRC Agent in your research, please cite our paper:
+
+```bibtex
+@inproceedings{zeng2027physicsgrounded,
+  author    = {Zihao Zeng and Xiaoyang Du and Haiyang Liu and Qing He and Yuyang Ye},
+  title     = {Physics-Grounded Graph Agents for Coordinated DRC Closure},
+  booktitle = {Proceedings of the Design, Automation and Test in Europe Conference (DATE)},
+  address   = {Dresden, Germany},
+  month     = mar,
+  year      = {2027}
+}
+```
